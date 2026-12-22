@@ -1,0 +1,21 @@
+services:
+  db:
+    image: postgres:16
+    container_name: tasknest-postgres
+    restart: unless-stopped
+    environment:
+      POSTGRES_DB: tasknest
+      POSTGRES_USER: tasknest
+      POSTGRES_PASSWORD: tasknest_dev_password
+    ports:
+      - "5432:5432"
+    volumes:
+      - tasknest_data:/var/lib/postgresql/data
+    healthcheck:
+      test: ["CMD-SHELL", "pg_isready -U tasknest -d tasknest"]
+      interval: 5s
+      timeout: 5s
+      retries: 10
+
+volumes:
+  tasknest_data:

@@ -1,0 +1,18 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root { font-family: "DM Sans", sans-serif; color: #173b37; background: #f3fbf9; }
+* { box-sizing: border-box; }
+body { margin: 0; min-width: 320px; min-height: 100vh; }
+button, input, textarea, select { font: inherit; }
+.font-display { font-family: "Manrope", sans-serif; }
+.app-bg {
+  background:
+    radial-gradient(circle at 8% 5%, rgba(186, 242, 224, .75), transparent 28rem),
+    radial-gradient(circle at 92% 0%, rgba(190, 225, 255, .72), transparent 30rem),
+    linear-gradient(135deg, #f4fcf8 0%, #f4faff 52%, #f0fbf7 100%);
+}
+.star { position: absolute; border-radius: 999px; background: #fff; box-shadow: 0 0 12px 3px rgba(255,255,255,.9); opacity: .8; }
+.glass { background: rgba(255,255,255,.78); backdrop-filter: blur(18px); border: 1px solid rgba(255,255,255,.9); box-shadow: 0 16px 45px rgba(34, 94, 82, .07); }
+.soft-shadow { box-shadow: 0 12px 35px rgba(30, 89, 78, .08); }
